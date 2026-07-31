@@ -1,0 +1,80 @@
+.heritage-stats {
+  background-color: var(--sulfag-bg-light);
+  padding: 72px 0;
+  border-top: 1px solid var(--sulfag-neutral);
+}
+
+.stats-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 32px 28px;
+  background: white;
+  border: 1px solid var(--sulfag-neutral);
+  border-radius: 16px;
+}
+
+.stat-number {
+  font-family: var(--font-heading);
+  font-size: 64px;
+  font-weight: 700;
+  color: var(--sulfag-primary);
+  margin-bottom: 8px;
+  line-height: 1;
+  transition: transform 0.1s ease-out;
+  display: inline-block;
+}
+
+.stat-label {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--sulfag-primary);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stat-description {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .heritage-stats {
+    padding: 56px 0;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .stat-item {
+    padding: 32px 24px;
+  }
+
+  .stat-number {
+    font-size: 48px;
+  }
+}
+
+
+
+
+
+
+
+
